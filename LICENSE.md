@@ -1,4 +1,4 @@
-Copyright (c) 2026 José pinto. Todos los derechos reservados.
+Copyright (c) 2026 - 2030 José pinto. Todos los derechos reservados.
 
 Este proyecto, "PayStash", es una obra personal protegida por
 las leyes de derechos de autor. No se permite su reproducción, distribución,
