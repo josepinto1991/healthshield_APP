@@ -168,3 +168,6 @@ flutter build appbundle --release
 - iOS (requiere Mac)
 bash
 flutter build ios --release
+
+## 📄 Licencia
+© 2026 José pinto. Todos los derechos reservados. Consulta el archivo [LICENSE](LICENSE) para más detalles.
