@@ -170,4 +170,4 @@ bash
 flutter build ios --release
 
 ## 📄 Licencia
-© 2026 José pinto. Todos los derechos reservados. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+© 2026 - 2030 José pinto. Todos los derechos reservados. Consulta el archivo [LICENSE](LICENSE) para más detalles.
